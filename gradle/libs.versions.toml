@@ -1,0 +1,24 @@
+[versions]
+jdk = "21"
+
+spring-boot = "3.5.5"
+spring-dependency-management = "1.1.7"
+
+git-properties = "2.5.3"
+cyclonedx = "2.3.1"
+
+[plugins]
+spring-boot = { id = "org.springframework.boot", version.ref = "spring-boot" }
+spring-dependency-management = { id = "io.spring.dependency-management", version.ref = "spring-dependency-management" }
+
+git-properties = { id = "com.gorylenko.gradle-git-properties", version.ref = "git-properties" }
+cyclonedx = { id = "org.cyclonedx.bom", version.ref = "cyclonedx" }
+
+[libraries]
+# Spring Boot starters
+spring-boot-web = { group = "org.springframework.boot", name = "spring-boot-starter-web" }
+spring-boot-actuator = { group = "org.springframework.boot", name = "spring-boot-starter-actuator" }
+
+# Testing
+spring-boot-test = { group = "org.springframework.boot", name = "spring-boot-starter-test" }
+junit-launcher = { group = "org.junit.platform", name = "junit-platform-launcher" }

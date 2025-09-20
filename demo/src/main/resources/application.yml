@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: demo
+
+management:
+  endpoints:
+    web:
+      base-path: /actuator
